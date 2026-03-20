@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Higher Lower - Countries Edition</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fuente gamer -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Starting Screen -->
+<div id="startScreen" class="start-screen">
+  <div class="start-content">
+    <div class="start-title">
+      <h1>HIGHER LOWER</h1>
+      <h2>COUNTRIES EDITION</h2>
+    </div>
+    <div class="start-description">
+      <p>Adivina que país tiene mas habitantes</p>
+    </div>
+    <div class="start-flags">
+      <div class="flag-sample" style="background-image: url('https://flagcdn.com/w320/cn.png')"></div>
+      <div class="vs-start">VS</div>
+      <div class="flag-sample" style="background-image: url('https://flagcdn.com/w320/in.png')"></div>
+    </div>
+    <button class="start-button" onclick="startGame()">COMENZAR JUEGO</button>
+  </div>
+</div>
+
+<!-- HUD (score) -->
+<div class="hud" style="display: none;">
+  <div class="player">Puntuación: <span id="score1">0</span></div>
+</div>
+
+<!-- Pantalla principal -->
+<div class="game">
+
+  <!-- CARD A -->
+  <div class="card-container">
+    <div class="card" id="cardA">
+    </div>
+    <div class="card-info">
+      <div class="metric-quote" id="metricQuoteA"></div>
+      <div class="metric-value" id="metricValueA">?</div>
+    </div>
+  </div>
+
+  <!-- CARD B -->
+  <div class="card-container">
+    <div class="card" id="cardB">
+    </div>
+    <div class="card-info">
+      <div class="metric-quote" id="metricQuoteB"></div>
+      <div class="metric-value" id="metricValueB">?</div>
+    </div>
+  </div>
+
+  <!-- VS Button Overlay -->
+  <div class="vs-overlay">VS</div>
+
+</div>
+
+<!-- SONIDOS -->
+<audio id="correctSound" src="sounds/correct.mp3"></audio>
+<audio id="wrongSound" src="sounds/wrong.mp3"></audio>
+
+<script src="subjects.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
